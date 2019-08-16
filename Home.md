@@ -4,7 +4,7 @@ Eternal Nature is designed to create a more immersive environment for players to
 
 ### Pages
 ##### [[Config and Setup|Config and Setup]]
-
+##### [[How it all works|How it works]]
 ***
 
 ### Issues & Bugs
