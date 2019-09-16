@@ -1,0 +1,1 @@
+Join the [Eternal Development Discord](https://discord.gg/Uk3M9Y6) for updates, feature requests and ideas or support.
