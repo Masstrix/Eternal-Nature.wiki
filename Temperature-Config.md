@@ -4,6 +4,8 @@ The temperature config is a simple way of handling the emission values for each 
 
 For example in biome `savanna` will also include `savanna_plateau` since they both contain savanna. Where `snowy_mountains` will override `mountains` since it's an exact match to a biome.
 
+Visit the ([Biome List|Biome List]) page to see a list of all biome names.
+
 ```
 biome:
   base: 13
