@@ -38,11 +38,11 @@ global:
 `randomly-spread-trees` sets if trees will randomly drop saplings making forests slowly grow over time. To make saplings spawn more frequently increase the `scans`.
 
 #### Auto Plant
-`enabled` sets if plants will attempt to automatically plant.
-
-`play-sound` sets if a sound is played when they plant. This is the same sound as normally placing the item.
-
-`replant-crops` if enabled will replant a crop when it's fully grown.
+> `enabled` sets if plants will attempt to automatically plant.
+> 
+> `play-sound` sets if a sound is played when they plant. This is the same sound as normally placing the item.
+> 
+> `replant-crops` if enabled will replant a crop when it's fully grown.
 
 All other options from the auto-plant section are the random chance of that plant being automatically planted. To disable a plant from being planted set it to `0.0`.
 
