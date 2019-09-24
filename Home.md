@@ -7,6 +7,7 @@ Eternal Nature is designed to create a more immersive environment for players to
 > ##### [[How it all works|How it works]]
 > ##### [[Temperature Config|Temperature Config]]
 > ##### [[Biome List|Biome List]]
+> ##### [Plugin JavaDocs](https://masstrix.github.io/Eternal-Nature/)
 
 
 ### Issues & Bugs
