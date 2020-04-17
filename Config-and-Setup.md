@@ -10,9 +10,13 @@ Configuration has been designed to be made easy to understand and handle with pl
 These are the core settings that are applied for all worlds on the server. 
 ```
 global:
-  waterfalls: true
-  falling-leaves: true
-  randomly-spread-trees:
+  falling-leaves:
+    enabled: true
+    range: 12
+    fidelity: 3
+    max-particles: 300
+    scan-delay: 100
+    spawn-chance: 0.005
     enabled: true
     range: 20
     scans: 2
@@ -31,11 +35,21 @@ global:
     flowers: 0.2
 ```
 
-`waterfalls` If true waterfall effects will be shown around waterfall like drops.
-
-`falling-leaves` If true leaves will randomly spawn leaf particles, these particles do not affect interaction with blocks or entities.
-
 `randomly-spread-trees` sets if trees will randomly drop saplings making forests slowly grow over time. To make saplings spawn more frequently increase the `scans`.
+
+#### Falling Leaves
+Falling leaf 'particles' are just armour stands as there is no way to create new particles server side. With this keep in mind that the higher you have it set the more entities there are being spawned which will impact server performance and could affect some players fps if to high.
+> `enabled` Sets if the falling leaf 'particles' are enabled.
+> 
+> `range` Sets the diameter of the scan area.
+> 
+> `fidelity` Sets the fidelity or quality of scanning done around the player. Higher this is the less blocks will be scanned per scan for nearby leave blocks. This can be used to reduce strain on the server if it is causing to much
+> 
+> `max-particles` Sets a hard cap on how many leaf 'particles' can be spawned at one time. 
+> 
+> `scan-delay`
+> 
+> `spawn-chance`
 
 #### Auto Plant
 > `enabled` sets if plants will attempt to automatically plant.
