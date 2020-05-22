@@ -48,6 +48,29 @@ Weather is stored as a single int value modifier. This is applied during a weath
 ## Biomes
 Biomes allow for a few of different ways of configuring them. A single exact value, an exact time based value, or a preset time value by name. Setting different temperatures for the time of day makes biomes temperatures slowly change during the day night cycle allowing for more realistic biome temperatures.
 
+Biome names are abstract and can be group together. When biomes are loaded it will look look for the closest matching biome in the config to whats set.
+
+#### Example
+`ocean: 10` will be applied to all ocean biomes. But if we added `warm_ocean: 15` to the section. This is a closer match to lukewarm_ocean, warm_ocean and deep_warm_ocean so these biomes will use the warm_ocean settings. In this case if we just used warm instead of warm_ocean, it would not override ocean since ocean is longer.
+```json
+ocean: 10
+# This will include:
+# ocean
+# deep_ocean
+# frozen_ocean
+# cold_ocean
+# deep_cold_ocean
+
+warm_ocean: 15
+# This will include:
+# lukewarm_ocean
+# deep_lukewarm_ocean
+# warm_ocean
+# deep_warm_ocean
+
+deep_frozen_ocean: 0
+```
+
 ### Single Exact Time
 ```css
 nether: 20
