@@ -1,4 +1,3 @@
-# Config and Setup
 Configuration has been designed to be made easy to understand and handle with plenty of options to change and alter. Most settings are able to be changed in game with the settings menu that can be opened with **/en settings**.
 
 ## General
