@@ -3,10 +3,9 @@
 Eternal Nature is designed to create a more immersive environment for players to enjoy without the need to client sided mods.
 
 ### Pages
-> ##### [[Config and Setup|Config and Setup]]
 > ##### [[How it all works|How it works]]
+> ##### [[Config and Setup|Config and Setup]]
 > ##### [[Temperature Config|Temperature Config]]
-> ##### [[Biome List|Biome List]]
 > ##### [Plugin JavaDocs](https://masstrix.github.io/Eternal-Nature/)
 
 
