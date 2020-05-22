@@ -1,5 +1,3 @@
-# How it all works
-
 Some of the main features in this plugin can take a bit of time to process making it a rather intensive plugin to have running.
 
 ### Temperature & Generation
