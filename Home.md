@@ -1,4 +1,4 @@
-<h1 align="center">Eternal Nature Wiki</h1>
+<img src="https://i.imgur.com/8zlezgy.jpg" align="center">
 
 Eternal Nature is designed to create a more immersive environment for players to enjoy without the need to client sided mods.
 
