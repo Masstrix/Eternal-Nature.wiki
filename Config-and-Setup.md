@@ -8,7 +8,7 @@ Configuration has been designed to be made easy to understand and handle with pl
 
 ## Global Settings
 These are the core settings that are applied for all worlds on the server. 
-```
+```json
 global:
   falling-leaves:
     enabled: true
