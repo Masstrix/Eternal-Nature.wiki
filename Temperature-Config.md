@@ -127,7 +127,6 @@ Blocks work in a similar way to biomes have a couple ways to assign a temperatur
 Any item put on the players armour slots will use the temperature values from this section. Any item can be put in here.
 ```css
   clothing:
-    turtle_helmet: 1
     leather_helmet: 2
     leather_chestplate: 3
     leather_leggings: 3
