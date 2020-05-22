@@ -1,32 +1,122 @@
-# Temperature Config
+The temperature config stores all the temperature data for a world. This includes blocks, weather, clothing and other modifiers. 
 
-The temperature config is a simple way of handling the emission values for each block, biome, weather, equipment item and such. The values in here can be an exact name of the subject or a general match to encompass a group of items.
+Temperatures in this config are emission modifiers, meaning it will add or subtract. If your temperature was 13 and you held an item with an emission of -3, your temperature would decrease to 10.
 
-For example in biome `savanna` will also include `savanna_plateau` since they both contain savanna. Where `snowy_mountains` will override `mountains` since it's an exact match to a biome.
-
-Visit the [[Biome List|Biome List]] page to see a list of all biome names.
-
+# General Options
+```css
+options:
+  direct-sun-amplifier: 1.3
+  cave-modifier: 0.7
+  global-scalar: 4
+  biome-default-temp: 13
 ```
-biome:
-  base: 13
-  ocean: 10
-  swamp: 17
-  mountains: 0
-  snowy_mountains: -5
-  snowy: -10
-  ice: -10
-  savanna: 20
 
-weather:
-  clear: 0
-  rain: -5
-  thunder: -8
-  
-blocks:
-  ice: -2
-  torch: 40
+This section stores general options for this config. These options are applied across the whole world and are not dependent on specific factors like data values.
 
-armor:
-  leather_helmet: 1
-  leather_chestplate: 3
+### Direct Sun Amplifier
+Sets how much a players temperature is amplified when in direct sunlight. A value of 1 will do nothing, where the default value 1.3 will make direct sunlight 30% stronger.
+
+### Cave Modifier
+Sets the modifier for when a player is inside a cave. This is by default set to be a cooler temperature to make caves a easier place to cool down in if a player gets to hot.
+
+### Global Scalar
+Int value. This is the falloff factor for the blocks emission. The larger this is the larger it's emission area is amplifying it's temperature impact. It's recommended keeping the values between 0 and 10.
+
+### Biome Default Temp
+If a biome is not set in the biomes data section then this temperature will be used. It's recommended to keep this value at an acceptable temperature that is average for the world the config is for.
+
+
+***
+
+
+# Data Section
+This section of the config stores all the temperature data assigned to blocks, biomes, environmental factors and items. Below is each section of this broken down.
+
+Names used for biomes and materials need to be an exact match for it to load.
+* [Biome List](https://minecraft.gamepedia.com/Biome#Biome_IDs)
+* [Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
+
+## Weather
+Weather is stored as a single int value modifier. This is applied during a weather event.
+```css
+  weather:
+    clear: 0
+    rain: -5
+    storm: -8
+```
+
+## Biomes
+Biomes allow for a few of different ways of configuring them. A single exact value, an exact time based value, or a preset time value by name. Setting different temperatures for the time of day makes biomes temperatures slowly change during the day night cycle allowing for more realistic biome temperatures.
+
+### Single Exact Time
+```css
+nether: 20
+```
+This is the most simple way to set a biomes temperature. This will ignore the time of day and simply set a constant temperature for the biome. 
+
+### List of Exact Times
+```css
+plains:
+  0: 10
+  18000: 3
+```
+Using an exact time allows for you to add as many temperatures to a specific time of day. The time is set as `time: temperature` as shown above. The time can range between 0 and 24000, any number larger or lower than this will be ignored.
+
+### Presets
+```css
+plains:
+  morning: 10
+  mid_night: 3
+```
+Using presets is an easy intuitive way to assign a temperature to the time of day.
+* morning
+* mid_day
+* dusk
+* mid_night
+
+```css
+  biomes:
+    ocean: 10
+    frozen_ocean: -10
+    plains:
+      morning: 10
+      mid_day: 18
+      dusk: 15
+      mid_night: 12
+```
+
+## Blocks
+Blocks work in a similar way to biomes have a couple ways to assign a temperature. You can either assign an single value as shown with the `torch` and `redstone_torch` below, or assigning a custom falloff/scalar for the block. The falloff will override the `global-scalar` in options allowing for blocks to have a different strength of emission.
+```css
+  blocks:
+    torch: 10
+    redstone_torch:
+      emission: 2
+    campfire:
+      emission: 20
+      falloff: 5
+    blue_ice:
+      emission: -1.8
+      falloff: 2
+```
+
+## Clothing
+Any item put on the players armour slots will use the temperature values from this section. Any item can be put in here.
+```css
+  clothing:
+    turtle_helmet: 1
+    leather_helmet: 2
+    leather_chestplate: 3
+    leather_leggings: 3
+    leather_boots: 1
+```
+
+***
+
+# Cache
+Do not modify this section. This is a small section that stores the worlds min and max temperature reached by a player. The data is used to create the progress scale for the players temperature as a boss bar.
+```css
+cache:
+  min-temp: 0
+  max-temp: 0
 ```
