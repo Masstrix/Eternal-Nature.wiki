@@ -32,19 +32,8 @@ If a biome is not set in the biomes data section then this temperature will be u
 # Data Section
 This section of the config stores all the temperature data assigned to blocks, biomes, environmental factors and items. Below is each section of this broken down.
 
-Biome and material names by default will be an exact match. But if you want to group items or biomes together to all use the same setting (eg, snow for snow and snow_block or ocean for every ocean biome) you can add a star to the end of its name `*`.
-
 * [Biome List](https://minecraft.gamepedia.com/Biome#Biome_IDs)
 * [Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
-
-#### Example of naming
-`ocean: 10`
-This will only use the biome "ocean"
-
-`ocean*: 10`
-This will include all ocean biomes
-
-`warm_ocean*: 18` This will override the above ocean and ocean* to affect lukewarm_ocean, deep_lukewarm_ocean, warm_ocean and deep_warm_ocean since they are all a closer match to warm_ocean.
 
 ## Weather
 Weather is stored as a single int value modifier. This is applied during a weather event.
@@ -58,28 +47,17 @@ Weather is stored as a single int value modifier. This is applied during a weath
 ## Biomes
 Biomes allow for a few of different ways of configuring them. A single exact value, an exact time based value, or a preset time value by name. Setting different temperatures for the time of day makes biomes temperatures slowly change during the day night cycle allowing for more realistic biome temperatures.
 
-Biome names are abstract and can be group together. When biomes are loaded it will look look for the closest matching biome in the config to whats set.
+Biome names by default will be an exact match. But if you want to group multiple biomes together to all use the same setting you can add a star `*` to the end of its name.
 
-#### Example
-`ocean: 10` will be applied to all ocean biomes. But if we added `warm_ocean: 15` to the section. This is a closer match to lukewarm_ocean, warm_ocean and deep_warm_ocean so these biomes will use the warm_ocean settings. In this case if we just used warm instead of warm_ocean, it would not override ocean since ocean is longer.
-```json
-ocean: 10
-# This will include:
-# ocean
-# deep_ocean
-# frozen_ocean
-# cold_ocean
-# deep_cold_ocean
+#### Example of naming
+`ocean: 10`
+This will only use the biome "ocean"
 
-warm_ocean: 15
-# This will include:
-# lukewarm_ocean
-# deep_lukewarm_ocean
-# warm_ocean
-# deep_warm_ocean
+`ocean*: 10`
+This will include all ocean biomes
 
-deep_frozen_ocean: 0
-```
+`warm_ocean*: 18` This will override the above ocean and ocean* to affect lukewarm_ocean, deep_lukewarm_ocean, warm_ocean and deep_warm_ocean since they are all a closer match to warm_ocean.
+
 
 ### Single Exact Time
 ```css
