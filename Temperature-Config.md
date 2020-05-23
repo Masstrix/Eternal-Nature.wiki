@@ -32,9 +32,19 @@ If a biome is not set in the biomes data section then this temperature will be u
 # Data Section
 This section of the config stores all the temperature data assigned to blocks, biomes, environmental factors and items. Below is each section of this broken down.
 
-Names used for biomes and materials need to be an exact match for it to load.
+Biome and material names by default will be an exact match. But if you want to group items or biomes together to all use the same setting (eg, snow for snow and snow_block or ocean for every ocean biome) you can add a star to the end of its name `*`.
+
 * [Biome List](https://minecraft.gamepedia.com/Biome#Biome_IDs)
 * [Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
+
+#### Example of naming
+`ocean: 10`
+This will only use the biome "ocean"
+
+`ocean*: 10`
+This will include all ocean biomes
+
+`warm_ocean*: 18` This will override the above ocean and ocean* to affect lukewarm_ocean, deep_lukewarm_ocean, warm_ocean and deep_warm_ocean since they are all a closer match to warm_ocean.
 
 ## Weather
 Weather is stored as a single int value modifier. This is applied during a weather event.
