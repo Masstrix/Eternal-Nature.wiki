@@ -80,10 +80,10 @@ plains:
   mid_night: 3
 ```
 Using presets is an easy intuitive way to assign a temperature to the time of day.
-* morning
-* mid_day
-* dusk
-* mid_night
+* morning/sunrise
+* mid_day/day
+* dusk/afternoon
+* mid_night/night
 
 ```css
   biomes:
