@@ -8,7 +8,8 @@
 * [[Temperature Config|Temperature Config]]
 
 #### Other
-[JavaDocs][javaDoc]
+[JavaDocs][javaDoc] <br>
+[[Known Issues / Bugs|Known Issues]]
 
 #### Connect
 Join the [Discord](https://discord.gg/Uk3M9Y6) for updates, feature requests and ideas or support.
