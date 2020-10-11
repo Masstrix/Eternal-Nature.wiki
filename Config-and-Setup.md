@@ -68,8 +68,17 @@ hydration:
   increase-from-activity: true
   damage-when-empty: true
   display:
+    enabled: true
     style: BOSSBAR
     warning-flash: true
+  drink_from_open_water: true
+  thirst-effect:
+    enabled: true
+    dehydrate-by: 0.1
+  consumables:
+    water_bottle: 4
+    potion: 3
+    milk_bucket: 7
 ```
 
 `enabled` Sets if hydration is enabled.
@@ -78,9 +87,23 @@ hydration:
 
 `damage-when-empty` When enabled players will be damaged when they have run out of water.
 
-`style` set where the hydration is displayed. This is either BOSSBAR or ACTIONBAR.
+`drink_from_open_water` If enabled players will be able to drink strait from open water. 
+
+#### Thirst Effect
+`enabled` If enabled players can get the thirst effect from doing actions such as drinking from open water.
+
+`dehydrate-by` Sets how much the player should dehydrate by each update tick. It's recommended to keep this low or hydration will become hard to manage at the start of games when you don't have a better source than open water.
+
+#### Display
+`enabled` If false the plugin will not display the players temperature to them. This may be useful if you are using another method to display it such as PlaceHolderAPI.
+
+`style` set where the hydration is displayed. This is either BOSSBAR, ACTIONBAR or XP_BAR.
 
 `warning-flash` flashes the hydration text when it's at a critical level.
+
+#### Consumables
+This is a list of items that when consumed will add some hydration to the player. The value of a full bar is the same as the players health of 20. The values will never go higher than this.
+You can set any material to have a consumable value, though it will only work for items the player can actually eat such as `cooked_beef` or `water_bottle`.
 
 ---
 
@@ -96,6 +119,7 @@ temperature:
   cold-damage: -5
   heat-damage: 90
   display:
+    enabled: true
     style: BOSSBAR
     warning-flash: true
   advanced:
@@ -119,6 +143,8 @@ temperature:
 `freeze` If true players who are colder than `cold-damage` will start being hurt.
 
 `sweat` If true players will randomly sweat, increasing in frequency the hotter they become.
+
+`display.enabled` If false the plugin will not display the players temperature to them. This may be useful if you are using anothe method to display it such as PlaceHolderAPI.
 
 `style` set where the temperature is displayed. This is either BOSSBAR or ACTIONBAR.
 
