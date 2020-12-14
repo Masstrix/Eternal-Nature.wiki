@@ -7,6 +7,9 @@
 * [[Main Config|Config and Setup]]
 * [[Temperature Config|Temperature Config]]
 
+#### External
+* [[Placeholders|Placeholders]]
+
 #### Other
 [JavaDocs][javaDoc] <br>
 [[Known Issues / Bugs|Known Issues]]
