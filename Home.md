@@ -16,4 +16,4 @@ The plugin has an API to use along with being able to directly use some of the f
 * [JavaDocs](https://masstrix.github.io/Eternal-Nature/)
 
 ## Issues & Bugs
-Please report and issues or bugs to the [issues tracker](https://github.com/Masstrix/Eternal-Nature/issues) to be resolved.
+Please report any issues or bugs to the [issues tracker](https://github.com/Masstrix/Eternal-Nature/issues) to be resolved.
