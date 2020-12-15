@@ -5,7 +5,9 @@
 
 #### Configure
 * [[Main Config|Config and Setup]]
-* [[Temperature Config|Temperature Config]]
+* [[Hydration|Hydration]]
+* [[Auto Planting|Auto Planting]]
+* [[Temperature|Temperature Config]]
 * [[Leaf Particles|Falling Leaf Particles]]
 
 #### External
