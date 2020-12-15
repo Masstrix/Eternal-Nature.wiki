@@ -2,7 +2,7 @@
     <img src="https://i.imgur.com/UUmOcmK.png">
 </div>
 
-Eternal Nature is designed to create a more immersive environment for players to enjoy without the need to client sided mods.
+Eternal Nature is designed to create a more immersive environment for players to enjoy without the need for client sided mods.
 
 ## Get Started
 * [[How it all works|How it works]]
