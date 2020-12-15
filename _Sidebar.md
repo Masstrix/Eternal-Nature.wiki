@@ -6,6 +6,7 @@
 #### Configure
 * [[Main Config|Config and Setup]]
 * [[Temperature Config|Temperature Config]]
+* [[Leaf Particles|Falling Leaf Particles]]
 
 #### External
 * [[Placeholders|Placeholders]]
