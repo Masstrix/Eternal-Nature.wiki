@@ -7,7 +7,7 @@ Eternal Nature is designed to create a more immersive environment for players to
 ## Get Started
 * [[How it all works|How it works]]
 * [[Main Configuration|Config and Setup]]
-* [[Temperature|Temperature Config]]
+* [[Temperature|Temperature]]
 * [[Hydration|Hydration]]
 * [[Leaf Particles|Falling Leaf Particles]]
 
