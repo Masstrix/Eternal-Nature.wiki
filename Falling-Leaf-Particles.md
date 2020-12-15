@@ -1,6 +1,4 @@
 <div align="center">
-   <h2>Falling Leaf Particles</h2>
-   <p>Particles that fall from leave blocks and settle on the ground.</p>
    <img src="https://i.imgur.com/3OaecsP.gif" alt="Falling Leaves Gif">
 </div>
 
