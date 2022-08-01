@@ -6,7 +6,7 @@
 #### Configure
 * [[Main Config|Config and Setup]]
 * [[Hydration|Hydration]]
-* [[Auto Planting|Auto Planting]]
+* [[Auto Planting|Config-and-Setup#auto-plant]]
 * [[Temperature|Temperature]]
 * [[Leaf Particles|Falling Leaf Particles]]
 
