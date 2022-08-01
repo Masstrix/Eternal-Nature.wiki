@@ -7,7 +7,7 @@ Configuration has been designed to be made easy to understand and handle with pl
 
 ## Global Settings
 These are the core settings that are applied for all worlds on the server. 
-```json
+```yaml
 global:
   falling-leaves:
     enabled: true
@@ -62,7 +62,7 @@ All other options from the auto-plant section are the random chance of that plan
 ---
 
 ## Hydration
-```
+```yaml
 hydration:
   enabled: true
   increase-from-activity: true
@@ -108,7 +108,7 @@ You can set any material to have a consumable value, though it will only work fo
 ---
 
 ## Temperature
-```
+```yaml
 temperature:
   enabled: true
   cause-damage: true
